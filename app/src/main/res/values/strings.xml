@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Masary</string>
+    <string name="notification_listener_label">Masary Bank &amp; InstaPay Listener</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Offline Privacy Badge -->
+    <string name="offline_badge">100% Offline • On-Device</string>
+    <string name="offline_manifesto_title">Strict Offline Privacy</string>
+    <string name="offline_manifesto_desc">Zero internet permission, zero cloud sync, and zero telemetry. Every SMS, notification, and balance stays encrypted in your device\'s local Room SQLite database.</string>
+
+    <!-- Permissions Setup Banner -->
+    <string name="permissions_banner_title">Auto-Capture Setup</string>
+    <string name="permissions_banner_subtitle">Enable SMS and Notification access to capture Egyptian banks, e-wallets, and InstaPay automatically.</string>
+    <string name="sms_permission_label">SMS Access</string>
+    <string name="notif_listener_label">Notification Access</string>
+    <string name="status_granted">Active</string>
+    <string name="status_needed">Needed</string>
+    <string name="grant_sms_button">Grant SMS</string>
+    <string name="open_notif_settings_button">Notification Settings</string>
+    <string name="restricted_settings_note">Android 13–16 tip: If sideloaded, open App Info → ⋮ → Allow restricted settings before enabling Notification Access.</string>
+    <string name="open_app_info_button">Open App Info</string>
+
+    <!-- Dashboard -->
+    <string name="total_net_balance">Total Net Balance</string>
+    <string name="monthly_income">This Month In</string>
+    <string name="monthly_expense">This Month Out</string>
+    <string name="accounts_section_title">Banks &amp; Wallets</string>
+    <string name="import_past_sms">Import Past SMS</string>
+    <string name="importing_sms">Scanning SMS…</string>
+    <string name="spending_breakdown_title">Monthly Spending Breakdown</string>
+    <string name="recent_transactions_title">Recent Transactions</string>
+    <string name="view_all">View All</string>
+    <string name="empty_accounts_title">No linked banks or wallets yet</string>
+    <string name="empty_accounts_desc">Tap Import Past SMS to scan your inbox or add a manual cash entry with +.</string>
+    <string name="empty_transactions_title">No transactions recorded</string>
+    <string name="empty_transactions_desc">Incoming bank SMS, InstaPay notifications, or manual cash entries will appear here automatically.</string>
+    <string name="empty_spending_desc">Expenses logged this month will generate your category breakdown.</string>
+
+    <!-- Manual Entry & Edit -->
+    <string name="add_transaction_title">Add Cash / Entry</string>
+    <string name="edit_transaction_title">Edit Transaction</string>
+    <string name="amount_label">Amount (EGP)</string>
+    <string name="merchant_label">Merchant / Counterparty</string>
+    <string name="account_label">Account / Wallet</string>
+    <string name="category_label">Category</string>
+    <string name="remaining_balance_label">Remaining Balance (Optional)</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="delete_transaction">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Backup & Settings -->
+    <string name="backup_section_title">Local Backup (Downloads)</string>
+    <string name="export_json_button">Export JSON Backup</string>
+    <string name="export_csv_button">Export CSV Sheet</string>
+    <string name="import_backup_button">Import JSON / CSV</string>
+    <string name="parser_tester_title">Offline Parser Tester</string>
+    <string name="parser_tester_hint">Paste an Egyptian bank SMS or InstaPay message to preview local extraction</string>
+    <string name="test_parse_button">Test Parse</string>
+</resources>
